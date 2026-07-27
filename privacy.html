@@ -14,7 +14,7 @@
 </style>
 
 <h1>Field Plate Privacy Policy</h1>
-<p class="updated">Last updated: July 26, 2026</p>
+<p class="updated">Last updated: July 27, 2026</p>
 
 <h2>Overview</h2>
 <p>Field Plate is a private, personal food journal. It is built to store your dish records for you, not to collect data about you for advertising or analytics. There are no social features, no ads, and no third-party tracking of any kind.</p>
@@ -27,7 +27,8 @@
 </ul>
 
 <h2>How We Use Your Information</h2>
-<p>Your dish entries are stored on your device and backed up to our database so they aren't lost if you lose your phone. If you use the optional "My Palate" summary feature, a small set of already-computed statistics — counts, percentages, and the names of your most-used tags and cities — is sent to Anthropic's Claude API to generate a short written summary. Your photos, notes, and raw entries are never sent for this purpose; only aggregate numbers are.</p>
+<p>Your dish entries are stored on your device and backed up to our database so they aren't lost if you lose your phone. If you use the optional "My Palate" summary feature, a small set of already-computed statistics — counts, percentages, and the names of your most-used tags and cities — is sent to Anthropic's Claude API to generate a short written summary. Your photos and raw entries are never sent for this purpose; only aggregate numbers are.</p>
+<p>If you tap "Analyze Photo" when adding a dish, that specific photo is sent to Anthropic's Claude API to suggest a dish name, a short description, and sensory tags. This only happens when you explicitly choose to use it — it is never automatic — and the suggestions are always yours to edit or ignore before saving.</p>
 
 <h2>Data Storage &amp; Security</h2>
 <p>Your data is stored using Supabase, a backend infrastructure provider, with database-level security rules ensuring only your own account can ever read or write your own data. Dish photos are stored in a private file storage bucket under the same protection.</p>
@@ -36,7 +37,7 @@
 <p>We do not sell your data. We do not share it for advertising. We do not use analytics or tracking SDKs. Your information is only ever processed by the infrastructure providers necessary to run the app itself:</p>
 <ul>
   <li><strong>Supabase</strong> — database, file storage, and authentication.</li>
-  <li><strong>Anthropic</strong> — generating the optional AI summary, using aggregate statistics only, as described above.</li>
+  <li><strong>Anthropic</strong> — generating the optional AI summary (aggregate statistics only) and the optional per-photo dish analysis (only the specific photo you choose to analyze), as described above.</li>
 </ul>
 
 <h2>Your Rights &amp; Account Deletion</h2>
